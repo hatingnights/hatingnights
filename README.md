@@ -23,9 +23,26 @@
 
 I'm a software developer focused on building digital products, custom systems and interactive experiences.
 
-My work spans across game development, backend systems and modern web technologies. I enjoy solving complex problems and transforming ideas into reliable, well-designed solutions.
+My work spans across game development, backend systems, low-level security tooling and modern web technologies. I enjoy solving complex problems and transforming ideas into reliable, well-designed solutions.
 
 Currently building and developing **Rage Studios**.
+
+<br />
+
+## Featured Projects
+
+<div align="center">
+
+<a href="https://github.com/hatingnights/RageEngine"><img width="48%" src="https://github-readme-stats.vercel.app/api/pin/?username=hatingnights&repo=RageEngine&theme=github_dark&hide_border=true&title_color=f97316&icon_color=f97316&text_color=c9d1d9&bg_color=0d1117" /></a>
+<a href="https://github.com/hatingnights/cloakstr"><img width="48%" src="https://github-readme-stats.vercel.app/api/pin/?username=hatingnights&repo=cloakstr&theme=github_dark&hide_border=true&title_color=f97316&icon_color=f97316&text_color=c9d1d9&bg_color=0d1117" /></a>
+<br />
+<a href="https://github.com/hatingnights/antidbg"><img width="48%" src="https://github-readme-stats.vercel.app/api/pin/?username=hatingnights&repo=antidbg&theme=github_dark&hide_border=true&title_color=f97316&icon_color=f97316&text_color=c9d1d9&bg_color=0d1117" /></a>
+<a href="https://github.com/hatingnights/intguard"><img width="48%" src="https://github-readme-stats.vercel.app/api/pin/?username=hatingnights&repo=intguard&theme=github_dark&hide_border=true&title_color=f97316&icon_color=f97316&text_color=c9d1d9&bg_color=0d1117" /></a>
+<br />
+<a href="https://github.com/hatingnights/memshield"><img width="48%" src="https://github-readme-stats.vercel.app/api/pin/?username=hatingnights&repo=memshield&theme=github_dark&hide_border=true&title_color=f97316&icon_color=f97316&text_color=c9d1d9&bg_color=0d1117" /></a>
+<a href="https://github.com/hatingnights/unhide-tool"><img width="48%" src="https://github-readme-stats.vercel.app/api/pin/?username=hatingnights&repo=unhide-tool&theme=github_dark&hide_border=true&title_color=f97316&icon_color=f97316&text_color=c9d1d9&bg_color=0d1117" /></a>
+
+</div>
 
 <br />
 
@@ -152,13 +169,13 @@ We can turn your requirements into a custom solution.
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=hatingnights&show_icons=true&theme=github_dark&hide_border=true&count_private=true" />
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=hatingnights&show_icons=true&theme=github_dark&hide_border=true&count_private=true&title_color=f97316&icon_color=f97316&text_color=c9d1d9&bg_color=0d1117" />
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=hatingnights&layout=compact&theme=github_dark&hide_border=true" />
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=hatingnights&layout=compact&theme=github_dark&hide_border=true&title_color=f97316&text_color=c9d1d9&bg_color=0d1117" />
 
 <br /><br />
 
-<img width="80%" src="https://github-readme-streak-stats.herokuapp.com/?user=hatingnights&theme=github-dark-blue&hide_border=true" />
+<img width="80%" src="https://streak-stats.demolab.com/?user=hatingnights&hide_border=true&background=0D1117&ring=F97316&fire=F97316&currStreakLabel=F97316&sideLabels=C9D1D9&dates=8B949E" />
 
 </div>
 
