@@ -175,7 +175,7 @@ We can turn your requirements into a custom solution.
 
 <br /><br />
 
-<img width="80%" src="https://streak-stats.demolab.com/?user=hatingnights&hide_border=true&background=0D1117&ring=F97316&fire=F97316&currStreakLabel=F97316&sideLabels=C9D1D9&dates=8B949E" />
+<img width="80%" src="https://streak-stats.demolab.com/?user=hatingnights&hide_border=true&background=0D1117&ring=F97316&fire=F97316&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=F97316&sideLabels=C9D1D9&dates=8B949E" />
 
 </div>
 
